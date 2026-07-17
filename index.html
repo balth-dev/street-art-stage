@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>My Website</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="hero-section">
+        <nav class="navbar">
+            <div class="container navbar-inner">
+                <div class="logo"><img src="images/logo.png" alt="Street Art Logo"></div>
+                <ul class="nav-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Gallery</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+        <div class="container hero-content">
+            <h1>Street Art Blog</h1>
+            <p class="subtitle">Hi! My name is Rahim and here is my work.</p>
+
+            <blockquote class="quote">
+                <p>"Art should comfort the disturbed and disturb the comfortable."</p>
+                <cite>Banksy</cite>
+            </blockquote>
+        </div>
+    </header>
+
+<main class="container">
+
+    <section class="services-grid-section">
+        <div class="container">
+            <div class="services-grid">
+                <div class="service-card">
+                    <span class="icon">🎨</span>
+                    <h3>Exhibitions</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+                <div class="service-card">
+                    <span class="icon">🖌️</span>
+                    <h3>Technics</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+                <div class="service-card">
+                    <span class="icon">🎥</span>
+                    <h3>Videos</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+                <div class="service-card">
+                    <span class="icon">🎙️</span>
+                    <h3>Interviews</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="blog-section">
+        <article class="blog-card">
+            <img src="images/pic02.jpg" alt="Art 1">
+            <div class="card-content">
+                <h3>Sed lorem adipiscing</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                <a href="#" class="btn">Learn More</a>
+            </div>
+        </article>
+        <article class="blog-card">
+            <img src="images/pic03.jpg" alt="Art 2">
+            <div class="card-content">
+                <h3>Accumsan integer</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                <a href="#" class="btn">Learn More</a>
+            </div>
+        </article>
+    </section>
+</main>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+        <div class="container">
+            <h2>SUBSCRIBE NOW</h2>
+            <p>Stay updated with our latest news and offers.</p>
+            <form action="#" method="post">
+                <input type="email" placeholder="Your email address" required>
+                <button type="submit" class="btn">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer réseaux sociaux -->
+    <footer>
+        <div class="container">
+            <div class="footer-social">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-basketball-ball"></i></a>
+            </div>
+            <p>2016 - MADE BY Rahim <span>Street Art</span> - YOUR CREATIVE AGENCY</p>
+        </div>
+    </footer>
+
+<!--
+    <script>
+        const navbar = document.querySelector('.navbar');
+        let lastScrollTop = 0;
+
+        window.addEventListener('scroll', () => {
+            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+
+            if (scrollTop > lastScrollTop && scrollTop > 80) {
+                navbar.classList.add('is-hidden');
+            } else {
+                navbar.classList.remove('is-hidden');
+            }
+
+            lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
+        });
+    </script> -->
+</body>
+</html>
