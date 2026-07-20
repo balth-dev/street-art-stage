@@ -322,7 +322,7 @@ nav a:hover { color:#e85252; }
     flex:1 1 300px;
     padding:15px 20px;
     border:none;
-    border-radi6px50px;
+    border-radius:50px;
     font-size:1rem;
     outline:none;
     box-shadow:0 8px 20px rgba(0,0,0,.12);
