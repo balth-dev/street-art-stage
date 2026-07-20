@@ -182,7 +182,7 @@ nav a:hover { color:#e85252; }
     padding:70px 0;
     background:rgba(249,249,252,.92);
     position:relative;
-    color: #e85252;
+    color: #f9f8f8;
 }
 
 .services-grid-section::before {
@@ -200,7 +200,7 @@ nav a:hover { color:#e85252; }
     gap:30px;
     padding:70px 0;
     position:relative;
-    color: #e85252;
+    color: #f2eded;
 }
 
 .blog-section::before {
@@ -210,7 +210,7 @@ nav a:hover { color:#e85252; }
     left:0;
     width:100%;
     height:4px;
-    background:#e85252;
+    background:#f6f5f5;
 }
 
 .blog-card {
@@ -240,28 +240,28 @@ nav a:hover { color:#e85252; }
 
 .card-content h3 {
     margin-bottom:10px;
-    color:#e85252;
+    color:#8d8b8b;
 }
 
 .card-content .btn {
     display:inline-block;
     margin-top:12px;
     padding:10px 18px;
-    background:linear-gradient(135deg, #d4b0b0, #c08d8d);
-    color:#fff;
+    background: #f6f6f6;
+    color:#505050;
     border-radius:50px;
     text-decoration:none;
     transition:transform .3s ease, background .3s ease;
 }
 
 .card-content .btn:hover {
-    background:#e85252;
+    background:#d13737;
     transform:translateY(-2px);
 }
 
 /* --- TITRES --- */
 .section-title { text-align:center; font-size:2rem; font-weight:600; margin-bottom:40px; color:#1a1a2e; }
-.section-title span { color:#e85252; }
+.section-title span { color:#8f8d8d; }
 
 /* --- SERVICES --- */
 .services-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px,1fr)); gap:40px; }
@@ -320,8 +320,9 @@ nav a:hover { color:#e85252; }
     outline:none;
     box-shadow:0 8px 20px rgba(0,0,0,.12);
 }
-.newsletter .btn { background:linear-gradient(135deg, #d4b0b0, #c08d8d); padding:15px 40px; }
-.newsletter .btn:hover { background:#e85252; }
+.newsletter .btn { background:#f5f4f4; padding:15px 40px; color: red; }
+.newsletter .btn:hover { background:#925858; }
+.newsletter .btncolor { background: rgb(234, 76, 40)}
 
 /* --- FOOTER --- */
 footer {
