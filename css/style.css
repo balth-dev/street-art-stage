@@ -1,9 +1,9 @@
 * { margin:0; padding:0; box-sizing:border-box; }
 
 body {
-    font-family: 'Open Sans', sans-serif;
+    font-family: 'Source Sans Pro', sans-serif;
     line-height:1.6;
-    color:#555;
+    color:#777777;
     background:linear-gradient(135deg, #fdfdfd 0%, #f4f1f7 100%);
     position:relative;
     min-height:100vh;
@@ -11,7 +11,7 @@ body {
 }
 
 p {
-    color: #3a1515;
+    color: #777777;
 }
 
 body::before {
@@ -33,7 +33,7 @@ body::after {
     z-index:-1;
 }
 
-.container { max-width:1200px; margin:0 auto; padding:0 20px; }
+.container { max-width:960px; margin:0 auto; padding:0 20px; }
 header, main, footer { position:relative; z-index:1; }
 
 /* --- HEADER (image de fond) --- */
@@ -64,7 +64,7 @@ header .hero-section .quote cite {
 }
 
 .quote p {
-    font-size: 1.15rem;
+    font-size: 30px;
     font-style: italic;
     color: #3a1515;
     margin: 0;
@@ -165,14 +165,14 @@ nav a:hover { color:#e85252; }
 }
 
 .hero-section h1 {
-    font-size:3.2rem;
+    font-size:56px;
     margin-bottom:10px;
     font-weight:700;
     letter-spacing:1px;
 }
 
 .subtitle {
-    font-size:1.2rem;
+    font-size:32px;
     margin-bottom:30px;
     opacity:.95;
     color: #fff;
@@ -182,7 +182,7 @@ nav a:hover { color:#e85252; }
     padding:70px 0;
     background:rgba(249,249,252,.92);
     position:relative;
-    color: #f9f8f8;
+    color: #7a7777;
 }
 
 .services-grid-section::before {
@@ -240,7 +240,8 @@ nav a:hover { color:#e85252; }
 
 .card-content h3 {
     margin-bottom:10px;
-    color:#8d8b8b;
+    color:#777777;
+    font-size:28px;
 }
 
 .card-content .btn {
@@ -266,6 +267,12 @@ nav a:hover { color:#e85252; }
 /* --- SERVICES --- */
 .services-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px,1fr)); gap:40px; }
 
+.service-card h3 { 
+    font-size:28px;
+    margin-bottom:15px;
+    color:#615e5e;
+}
+
 .service-card {
     background:#fff;
     padding:30px 25px;
@@ -280,7 +287,7 @@ nav a:hover { color:#e85252; }
 }
 .service-card .icon { font-size:3rem; display:block; margin-bottom:15px; }
 .service-card h3 { font-size:1.25rem; margin-bottom:10px; color:#a7a7a7; }
-.service-card p { color:#3a1515; font-size:.95rem; }
+.service-card p { color:#777777; font-size:16px; }
 
 /* --- NEWSLETTER --- */
 .newsletter {
@@ -294,7 +301,7 @@ nav a:hover { color:#e85252; }
 
 .newsletter h2 {
     color:#fff;
-    font-size:2rem;
+    font-size:28px;
     margin-bottom:10px;
 }
 
@@ -315,7 +322,7 @@ nav a:hover { color:#e85252; }
     flex:1 1 300px;
     padding:15px 20px;
     border:none;
-    border-radius:50px;
+    border-radi6px50px;
     font-size:1rem;
     outline:none;
     box-shadow:0 8px 20px rgba(0,0,0,.12);
@@ -334,6 +341,7 @@ footer {
 
 footer p,
 footer span {
+    font-size:12px;
     color: #e85555;
 }
 footer span { color:#d4b0b0; }
